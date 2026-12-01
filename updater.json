@@ -1,12 +1,12 @@
 {
-  "version": "2.2.1",
-  "notes": "Fairy's Secret Folder 2.2.1: small fixes.",
-  "pub_date": "2026-11-13T15:33:09Z",
+  "version": "2.3.0",
+  "notes": "Fairy's Secret Folder 2.3.0: Fairy-led first run with three interface levels, in-app XXMI install and DirectX 12 alerts, inline card editing and batch tags, one mod per Agent, import carry-over and undo, better in-game toggle saving and hot-reload toast, ranked Discover search with community tags, crash diagnosis, and fixes.",
+  "pub_date": "2026-12-01T23:14:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQmI4ZlllQWNVZ2k1dHpFNUNDMFBKUytMWmpYd3g4dWhsamJkU09kdzlpZG1yUEFOOEJ0Uy8raTFsODdVL2dBS3dGa1hmTmpEYkNoOGcrQlNYT2JQTUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NTgzOTg1CWZpbGU6WlpaIE1vZCBIdWJfMi4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMi4xCmFTUUs4ODlyajBmYmhrWVFUa0djUXlRUUdyYUlvM2lCNnpXY1lNUXBWQjRraFBZV3VkYUhOWU1OQVUwTXJ3UFVBL0ZHNUU0ZStZbFJzVkFOVno0REFBPT0K",
-      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.2.1/ZZZ.Mod.Hub_2.2.1_x64-setup.exe",
-      "md5": "5de318cebd6eb866c4eff66146ed2684"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQmQvTERtdVNnZlVyKzhMbmFpM3gwWWVlM2NSbGlCN1hNcitMQ2ZRck4zb21yWFBlVHNhd1czWGNKSVdicUExQS9DK2J6aWtPVWNhTGRGTXY4OGdtTndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY2ODczCWZpbGU6WlpaIE1vZCBIdWJfMi4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMy4wCkxqMklnYnhCTlV5WHorZFB4TkNrdnBuMEpNMHhnMEpNOUtKNi9tNVVUSjBQVkIzRTV6SVBMRy9xQnlTVUczQWY0MGZudS9VcFlmZXBMazRvRmlKTkR3PT0K",
+      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.0/ZZZ.Mod.Hub_2.3.0_x64-setup.exe",
+      "md5": "9158064513e48c1084cf04857d1ab748"
     }
   }
 }
