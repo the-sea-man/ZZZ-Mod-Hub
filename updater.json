@@ -1,12 +1,12 @@
 {
-  "version": "2.3.0",
-  "notes": "Fairy's Secret Folder 2.3.0: Fairy-led first run with three interface levels, in-app XXMI install and DirectX 12 alerts, inline card editing and batch tags, one mod per Agent, import carry-over and undo, better in-game toggle saving and hot-reload toast, ranked Discover search with community tags, crash diagnosis, and fixes.",
-  "pub_date": "2026-12-01T23:14:37Z",
+  "version": "2.3.1",
+  "notes": "Fairy's Secret Folder 2.3.1: Fairy-led first run with three interface levels, in-app XXMI install and DirectX 12 alerts, inline card editing and batch tags, one mod per Agent, import carry-over and undo, better in-game toggle saving and hot-reload toast, ranked Discover search with community tags, crash diagnosis, an installer that fewer antivirus programs wrongly flag, and fixes.",
+  "pub_date": "2026-12-02T04:36:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQmQvTERtdVNnZlVyKzhMbmFpM3gwWWVlM2NSbGlCN1hNcitMQ2ZRck4zb21yWFBlVHNhd1czWGNKSVdicUExQS9DK2J6aWtPVWNhTGRGTXY4OGdtTndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY2ODczCWZpbGU6WlpaIE1vZCBIdWJfMi4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMy4wCkxqMklnYnhCTlV5WHorZFB4TkNrdnBuMEpNMHhnMEpNOUtKNi9tNVVUSjBQVkIzRTV6SVBMRy9xQnlTVUczQWY0MGZudS9VcFlmZXBMazRvRmlKTkR3PT0K",
-      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.0/ZZZ.Mod.Hub_2.3.0_x64-setup.exe",
-      "md5": "9158064513e48c1084cf04857d1ab748"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQmRVMVFWbmtrWlJmWVQwbFpPRkc2djY0emVMUnFVakN4aU5QRjAvK1VSSlZGcTVaeVYvZ0E5b0JxSEc4TEMrSjhKR0FHazFNZ2JjTGkxVlo4UUwrc1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2MTkzCWZpbGU6WlpaIE1vZCBIdWJfMi4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMy4xCkdBdEZWWW1hOWY1Y1p1RGp4OEVUTnNmRjlmNjV2OUgwWjlTVkZjYzNYRlFPMi9HMUpGcmpXNUEraGtlbW5GUWJoYW9ZS1dDQkNWT0JZVWZLQ0ZBV0FnPT0K",
+      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.1/ZZZ.Mod.Hub_2.3.1_x64-setup.exe",
+      "md5": "d84e877b95f6135d8d54212774490c49"
     }
   }
 }
