@@ -1,12 +1,17 @@
 {
-  "version": "2.3.1",
-  "notes": "Fairy's Secret Folder 2.3.1: Fairy-led first run with three interface levels, in-app XXMI install and DirectX 12 alerts, inline card editing and batch tags, one mod per Agent, import carry-over and undo, better in-game toggle saving and hot-reload toast, ranked Discover search with community tags, crash diagnosis, an installer that fewer antivirus programs wrongly flag, and fixes.",
-  "pub_date": "2026-12-02T04:36:37Z",
+  "version": "2.3.2",
+  "notes": "Fairy's Secret Folder 2.3.2: NPC and Enemy libraries and more Bangboos, smarter Auto-Sort, block creators in Discover, more Mod Warnings checks, a stronger mod fixer, pick which image packs to download, sturdier installs and downloads, better mainland China support, experimental Linux and Steam Deck, and fixes.",
+  "pub_date": "2026-12-06T08:37:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQmRVMVFWbmtrWlJmWVQwbFpPRkc2djY0emVMUnFVakN4aU5QRjAvK1VSSlZGcTVaeVYvZ0E5b0JxSEc4TEMrSjhKR0FHazFNZ2JjTGkxVlo4UUwrc1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2MTkzCWZpbGU6WlpaIE1vZCBIdWJfMi4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMy4xCkdBdEZWWW1hOWY1Y1p1RGp4OEVUTnNmRjlmNjV2OUgwWjlTVkZjYzNYRlFPMi9HMUpGcmpXNUEraGtlbW5GUWJoYW9ZS1dDQkNWT0JZVWZLQ0ZBV0FnPT0K",
-      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.1/ZZZ.Mod.Hub_2.3.1_x64-setup.exe",
-      "md5": "d84e877b95f6135d8d54212774490c49"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQlZPL20zSXVFbGNHRk91dC8rbitJeUNSV1lFWmkxYjBGdk9rUEE5NlBsSE1xdkxoZHBTbVEvYTVBNTcvUUZGdVB0dW5EVk4vNE9veWwvN1dlSHpmM0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ1MTc3CWZpbGU6WlpaIE1vZCBIdWJfMi4zLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMy4yClVpcEJHK3NNWTcyS096VnIvL3FyRW1QRlh1OEUzRi9iU05ZL3dwd1MzenZkOHBaUGVQY0RJK3Z6bUlTeVl5TWkyZ3NyT2ljVXVITDFnQWU1Mm5QdUJnPT0K",
+      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.2/ZZZ.Mod.Hub_2.3.2_x64-setup.exe",
+      "md5": "e66eaab7913b6d44b9f83e8c9fc0b838"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQlJPYWxaMmdJaEphQytCWklaQnA3YlVYMXppWDdlM0MvcDFyaTZYWndFakQrT0dLYzBCcUdiQkpSUnJSeDBOVCtuWDJLL0k4YVl3eWdIS2x2anpNNlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NzY5CWZpbGU6WlpaIE1vZCBIdWJfMi4zLjJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyLjMuMgpxNEVIL0Y4NkdRWkJ4bitoY05zZE9YOXFUT0hrNzduMkd1cGxkTkxnWGhyQlZpTS9CZEZtL2FOcmR5WHc2SmU0SDNTbkR4cnhSNWlSaWdUaUQ0MmlEQT09Cg==",
+      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.2/ZZZ.Mod.Hub_2.3.2_amd64.AppImage",
+      "md5": "8465fa76344c7c0ae447834f677edb86"
     }
   }
 }
