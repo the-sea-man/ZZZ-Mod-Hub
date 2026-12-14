@@ -1,17 +1,17 @@
 {
-  "version": "2.3.2",
-  "notes": "Fairy's Secret Folder 2.3.2: NPC and Enemy libraries and more Bangboos, smarter Auto-Sort, block creators in Discover, more Mod Warnings checks, a stronger mod fixer, pick which image packs to download, sturdier installs and downloads, better mainland China support, experimental Linux and Steam Deck, and fixes.",
-  "pub_date": "2026-12-06T08:37:52Z",
+  "version": "2.3.3",
+  "notes": "Fairy's Secret Folder 2.3.3: mods that turn on the mods they need, updates that keep your name, notes, tags and presets, 9 in-game save slots that stay saved, a faster F10 with the in-game menu, installing from a folder, the Weapons tab with pictures, achievement tiers, and many fixes from your feedback.",
+  "pub_date": "2026-12-14T06:45:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQlZPL20zSXVFbGNHRk91dC8rbitJeUNSV1lFWmkxYjBGdk9rUEE5NlBsSE1xdkxoZHBTbVEvYTVBNTcvUUZGdVB0dW5EVk4vNE9veWwvN1dlSHpmM0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ1MTc3CWZpbGU6WlpaIE1vZCBIdWJfMi4zLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMy4yClVpcEJHK3NNWTcyS096VnIvL3FyRW1QRlh1OEUzRi9iU05ZL3dwd1MzenZkOHBaUGVQY0RJK3Z6bUlTeVl5TWkyZ3NyT2ljVXVITDFnQWU1Mm5QdUJnPT0K",
-      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.2/ZZZ.Mod.Hub_2.3.2_x64-setup.exe",
-      "md5": "e66eaab7913b6d44b9f83e8c9fc0b838"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQlo2T0t5QUxlWnJ4bGFZdzlYVDdoT0JMOTNTbUlrT1h4eWNIdnRRUFE2RHV5VndvNzkvTk5KRDFlQ1pkUnJVNThqMk5scVR6Tzk3eEZxdjhWUGRtaXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjI3MDMwCWZpbGU6WlpaIE1vZCBIdWJfMi4zLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMy4zCkw1TU9naWxwSndpWG9mYkpjRXFnYlZRS2ZGQ1FaZVNTZmV4eGFqeGJLUlMzWXM3bmNkcTUveTRXakNjMEpSekVwVHN4OXVCOVY3aGhoRzBMaFJkdkNRPT0K",
+      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.3/ZZZ.Mod.Hub_2.3.3_x64-setup.exe",
+      "md5": "f1955bff30ff54902a451960e49064fd"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQlJPYWxaMmdJaEphQytCWklaQnA3YlVYMXppWDdlM0MvcDFyaTZYWndFakQrT0dLYzBCcUdiQkpSUnJSeDBOVCtuWDJLL0k4YVl3eWdIS2x2anpNNlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NzY5CWZpbGU6WlpaIE1vZCBIdWJfMi4zLjJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyLjMuMgpxNEVIL0Y4NkdRWkJ4bitoY05zZE9YOXFUT0hrNzduMkd1cGxkTkxnWGhyQlZpTS9CZEZtL2FOcmR5WHc2SmU0SDNTbkR4cnhSNWlSaWdUaUQ0MmlEQT09Cg==",
-      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.2/ZZZ.Mod.Hub_2.3.2_amd64.AppImage",
-      "md5": "8465fa76344c7c0ae447834f677edb86"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVkR0d2JKR0EzQmRGRGk0bjZVYVc2QkRvR1YrNFhSSWIwUXNmcmdWdkplK21FanJ4TkpsN1RDQWhmSkFxSnNHVUxHNEwzbDl6bU1jNUJVK1BBNDFuekVCQUJmUXpZZmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjI3NDU1CWZpbGU6WlpaIE1vZCBIdWJfMi4zLjNfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyLjMuMwpBdXR1MzNieGRoVEN2ay9Ta2UxRzY3cEc2QTlRV0UzbkpXTDJtMFEwR3VjcEY0NlBnMFF2QWhBbURYNFRRWktDVmE5Q2ZBSU9OSXFGcmxYbHlLUldCQT09Cg==",
+      "url": "https://github.com/the-sea-man/ZZZ-Mod-Hub/releases/download/v2.3.3/ZZZ.Mod.Hub_2.3.3_amd64.AppImage",
+      "md5": "5692538d862e943a4ea99c21c5eff864"
     }
   }
 }
